@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Al-Khubrany Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work — a data analyst's portfolio read by recruiters in under a minute
+   IDEA a consulting firm's case-study book: numbered cases, result first, metric tiles
+   PICTURE dark hero with the real Power BI dashboard in a framed window
+   COLOUR ink navy #0c1b22 hero, white body, teal #0b6e6e accent, mint #3fd0b8 on dark
+   TYPE Inter 800 tight headings + JetBrains Mono for labels and numbers
+   LAYOUT laptop: hero split, 5-card index, alternating cases; phone: one column */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a1418);--alt:light-dark(#f4f7f8,#0f1d22);--ink:light-dark(#0c1b22,#e6eef0);
+--mute:light-dark(#56656c,#94a6ac);--acc:light-dark(#0b6e6e,#3fd0b8);--rule:light-dark(#dde4e7,#20323a);
+--card:light-dark(#ffffff,#10202a);--navy:#0c1b22;--mint:#3fd0b8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,44px)}
+p{margin:0 0 12px}
+a{color:var(--acc)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(44px,6vw,96px);padding-inline:max(5vw,18px)}
+.wrap{max-width:1200px;margin:0 auto}
+.eyebrow{font:500 13px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);display:block;margin-bottom:14px}
+.sub{color:var(--mute);font-size:18px;max-width:60ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid currentColor;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid #ffffff14}
+nav .wrap{display:flex;align-items:center;gap:26px;padding:14px max(5vw,18px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;margin-right:auto;color:#fff;text-decoration:none}
+.logo i{width:32px;height:32px;border-radius:7px;background:var(--mint);color:var(--navy);display:grid;place-items:center;font:700 14px "JetBrains Mono",monospace;font-style:normal}
+nav .links a{color:#c9d6da;text-decoration:none;font-size:14px;font-weight:500}
+nav .links a:hover{color:#fff}
+nav .links{display:flex;gap:26px}
+@media(max-width:720px){nav .links{display:none}}
+</style>
+<nav><div class="wrap"><a class="logo" href="#top"><i>MK</i>Mohammed Al-Khubrany</a><div class="links"><a href="#work">Work</a><a href="#stack">Stack</a><a href="#creds">Credentials</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 30%,#3fd0b826,transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;padding:6px 12px;border:1px solid #ffffff2e;border-radius:999px;color:#d6e2e5;margin-bottom:24px}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px #3fd0b833}
+.id{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.id img{width:68px;height:68px;border-radius:50%;object-fit:cover;border:2px solid var(--mint)}
+.id div{font-size:15px;color:#aebfc4;line-height:1.45}.id strong{color:#fff;display:block;font-size:17px}
+.hero h1{font-size:clamp(36px,5vw,60px)}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero .sub{color:#b4c4c9}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn.solid{background:var(--mint);border-color:var(--mint);color:var(--navy)}
+.btn.ghost{color:#fff;border-color:#ffffff4d}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;border-top:1px solid #ffffff24}
+.kpis div{padding:16px 0 0}
+.kpis strong{display:block;font:500 clamp(26px,3vw,34px)/1.1 "JetBrains Mono",monospace;color:#fff}
+.kpis span{font-size:13px;color:#8fa4aa}
+.window{border-radius:12px;overflow:hidden;background:#13262e;border:1px solid #ffffff1f;box-shadow:0 40px 80px -30px #000c}
+.window .bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid #ffffff14}
+.window .bar i{width:10px;height:10px;border-radius:50%;background:#ffffff2a}
+.window .bar span{margin-left:10px;font:12px "JetBrains Mono",monospace;color:#8fa4aa;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero figcaption{font-size:13px;color:#8fa4aa;margin-top:12px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <span class="pill"><b></b>Open to co-op training · Riyadh</span>
+    <div class="id"><img src="img/me.jpg" alt="Mohammed Al-Khubrany"><div><strong>Mohammed Al-Khubrany</strong>Information Systems · Data Science track · KSU</div></div>
+    <h1>Data analyst who turns raw data into <em>clear decisions.</em></h1>
+    <p class="sub">I clean, model and visualise data with Python, SQL, R and Power BI. Five case studies below, each with the problem, the approach and the result.</p>
+    <div class="btns"><a class="btn solid" href="#work">View case studies →</a><a class="btn ghost" href="https://www.linkedin.com/in/mohammed-alkhubrany">LinkedIn</a></div>
+    <div class="kpis"><div><strong>05</strong><span>case studies</span></div><div><strong>10+</strong><span>certifications</span></div><div><strong>2027</strong><span>graduation</span></div></div>
+  </div>
+  <figure style="margin:0"><div class="window"><div class="bar"><i></i><i></i><i></i><span>ecommerce_sales_profitability.pbix</span></div><img src="img/ecom.jpg" alt="E-Commerce Sales and Profitability dashboard in Power BI"></div><figcaption>Featured case · E-Commerce Sales &amp; Profitability dashboard, Power BI</figcaption></figure>
+</div></header>
+
+<style>
+#work .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.index{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.index a{display:flex;flex-direction:column;gap:8px;padding:20px;border:1px solid var(--rule);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.index a:hover{border-color:var(--acc);transform:translateY(-2px)}
+.index small{font:500 12px "JetBrains Mono",monospace;color:var(--acc)}
+.index b{font-size:16px;line-height:1.3}
+.index span{font-size:13px;color:var(--mute);margin-top:auto}
+@media(max-width:1000px){.index{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.index{grid-template-columns:1fr}}
+</style>
+<section id="work" class="band"><div class="wrap">
+  <div class="top"><div><span class="eyebrow">Selected work</span><h2>Five case studies</h2></div><p class="sub" style="margin:0">Business intelligence, machine learning, NLP and statistics, from coursework and a professional bootcamp.</p></div>
+  <div class="index">
+    <a href="#c1"><small>01 · BI</small><b>E-Commerce Sales &amp; Profitability</b><span>Power BI · DAX</span></a>
+    <a href="#c2"><small>02 · ML</small><b>Loan Approval Prediction</b><span>Python · scikit-learn</span></a>
+    <a href="#c3"><small>03 · NLP</small><b>Text Feature Extraction</b><span>BoW vs TF-IDF</span></a>
+    <a href="#c4"><small>04 · Viz</small><b>Video Games Sales</b><span>Excel dashboard</span></a>
+    <a href="#c5"><small>05 · Stats</small><b>Big Data Analytics in R</b><span>K-Means · Naive Bayes</span></a>
+  </div>
+</div></section>
+
+<style>
+.case{padding-block:clamp(40px,5vw,72px);padding-inline:max(5vw,18px);border-top:1px solid var(--rule)}
+.case:nth-of-type(odd){background:var(--alt)}
+.case .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:start}
+.case.flip .txt{order:2}
+.num{font:500 13px "JetBrains Mono",monospace;color:var(--mute);display:block;margin-bottom:10px}
+.case h3{font-size:clamp(26px,2.8vw,34px);margin-bottom:14px}
+.case .ctx{color:var(--mute);margin-bottom:22px}
+.pa{display:grid;gap:14px;margin-bottom:22px}
+.pa div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;font-size:15px}
+.pa dt,.pa b{font:500 12px/1.9 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--acc)}
+.result{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--acc);border-radius:8px;padding:16px 18px;font-weight:500;margin-bottom:20px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.tiles div{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px}
+.tiles strong{display:block;font:500 clamp(20px,2.2vw,26px)/1.1 "JetBrains Mono",monospace;color:var(--acc)}
+.tiles span{font-size:12.5px;color:var(--mute);line-height:1.35;display:block;margin-top:6px}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools span{font:500 12.5px "JetBrains Mono",monospace;padding:5px 10px;border-radius:6px;background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--acc)}
+.vis{display:grid;gap:14px}
+.vis img,.frame{border-radius:10px;border:1px solid var(--rule);background:#fff}
+.frame{background:var(--card);padding:20px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cap{font-size:13px;color:var(--mute)}
+.ft{font-weight:600;font-size:15px;margin-bottom:14px;display:block}
+.rows{display:grid;gap:9px}
+.row{display:grid;grid-template-columns:7em minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:14px}
+.bar{height:12px;background:var(--alt);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:3px}
+.row b{text-align:right;font:500 13px "JetBrains Mono",monospace}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+.flow div{position:relative;padding:16px 14px 0 0;border-top:2px solid var(--acc);font-size:14px;line-height:1.4}
+.flow div::before{counter-increment:s;content:"0" counter(s);display:block;font:500 12px "JetBrains Mono",monospace;color:var(--acc);margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font:500 12px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);text-align:left;padding:0 6px 10px;border-bottom:1.5px solid var(--ink)}
+td{padding:10px 6px;border-bottom:1px solid var(--rule)}
+.r{text-align:right;font-family:"JetBrains Mono",monospace;font-size:13px}
+pre{background:#0c1b22;color:#d4e2e5;border-radius:10px;padding:18px;font:13px/1.6 "JetBrains Mono",monospace;overflow-x:auto;margin:0}
+pre .c{color:#6f8990}pre .k{color:#3fd0b8}
+@media(max-width:900px){.case .wrap{grid-template-columns:1fr}.case.flip .txt{order:0}.flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}}
+@media(max-width:480px){.two,.tiles{grid-template-columns:1fr}.row{grid-template-columns:6em minmax(0,1fr) 3.4em}.pa div{grid-template-columns:1fr;gap:2px}}
+</style>
+
+<section class="case" id="c1"><div class="wrap">
+  <div class="txt">
+    <span class="num">01 / 05 · Business Intelligence · SIYAQ Bootcamp, 2026</span>
+    <h3>E-Commerce Sales &amp; Profitability</h3>
+    <dl class="pa">
+      <div><dt>Problem</dt><dd style="margin:0">Management needed one view of sales and profit across segments, regions and shipping modes.</dd></div>
+      <div><dt>Approach</dt><dd style="margin:0">Cleaned the Superstore data in Excel, modelled it with Power Query, wrote DAX measures for the KPIs and built one interactive page.</dd></div>
+    </dl>
+    <div class="tiles"><div><strong>$2.3M</strong><span>total sales</span></div><div><strong>$286K</strong><span>total profit</span></div><div><strong>59%</strong><span>of sales via Standard Class</span></div></div>
+    <p class="result">The West region leads on profit, and Technology is the top-selling category.</p>
+    <div class="tools"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span></div>
+  </div>
+  <div class="vis"><img src="img/ecom.jpg" alt="Power BI dashboard with KPIs and sales by ship mode, category, region and date"><span class="cap">Final dashboard, filterable by customer segment</span></div>
+</div></section>
+
+<section class="case flip" id="c2"><div class="wrap">
+  <div class="txt">
+    <span class="num">02 / 05 · Machine Learning · 2026</span>
+    <h3>Loan Approval Prediction</h3>
+    <dl class="pa">
+      <div><dt>Problem</dt><dd style="margin:0">Predict whether a loan application will be approved, and explain what drives the decision.</dd></div>
+      <div><dt>Approach</dt><dd style="margin:0">Explored 614 applications, imputed missing values by group, log-transformed skewed amounts, then compared Logistic Regression with Random Forest.</dd></div>
+    </dl>
+    <div class="tiles"><div><strong>614</strong><span>applications analysed</span></div><div><strong>13</strong><span>input features</span></div><div><strong>5-fold</strong><span>cross-validation</span></div></div>
+    <p class="result">Credit history was the strongest signal. Random Forest hit 100% on training data but cross-validation showed overfitting, so the simpler, explainable model won.</p>
+    <div class="tools"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>Seaborn</span></div>
+  </div>
+  <div class="vis">
+    <div class="frame"><span class="ft">Pipeline</span><div class="flow"><div>Explore distributions and crosstabs</div><div>Impute median per group</div><div>Log-transform income and loan</div><div>Compare models with CV</div></div></div>
+    <div class="frame"><span class="ft">Model recommendation</span><table><thead><tr><th>Situation</th><th>Best fit</th></tr></thead><tbody>
+      <tr><td>One dominant feature, decision must be explained</td><td>Logistic Regression</td></tr>
+      <tr><td>Non-linear, interacting features</td><td>Random Forest</td></tr>
+      <tr><td>Small data, high overfitting risk</td><td>Logistic Regression</td></tr>
+    </tbody></table></div>
+  </div>
+</div></section>
+
+<section class="case" id="c3"><div class="wrap">
+  <div class="txt">
+    <span class="num">03 / 05 · NLP · ISY459, 2026</span>
+    <h3>Text Feature Extraction</h3>
+    <dl class="pa">
+      <div><dt>Problem</dt><dd style="margin:0">Tell promotional messages from normal ones, and test which text representation works better.</dd></div>
+      <div><dt>Approach</dt><dd style="margin:0">Built hand-crafted features with Pandas, then compared Bag of Words with TF-IDF in scikit-learn pipelines.</dd></div>
+    </dl>
+    <div class="tiles"><div><strong>0.889</strong><span>CV accuracy, Bag of Words</span></div><div><strong>0.90</strong><span>precision, both methods</span></div><div><strong>−12 pts</strong><span>when stopwords removed</span></div></div>
+    <p class="result">Both methods tied on the test set. Removing stopwords hurt, because normal messages use more of them, so they carry signal here.</p>
+    <div class="frame" style="margin-bottom:20px"><table><thead><tr><th>Metric</th><th class="r">BoW</th><th class="r">TF-IDF</th></tr></thead><tbody>
+      <tr><td>Accuracy</td><td class="r">0.815</td><td class="r">0.815</td></tr><tr><td>Precision</td><td class="r">0.900</td><td class="r">0.900</td></tr><tr><td>Recall</td><td class="r">0.692</td><td class="r">0.692</td></tr><tr><td>Cross-val (5-fold)</td><td class="r">0.889</td><td class="r">0.878</td></tr>
+    </tbody></table></div>
+    <div class="tools"><span>Python</span><span>scikit-learn</span><span>Pandas</span><span>NLTK</span></div>
+  </div>
+  <div class="vis">
+    <img src="img/nlp-features.jpg" alt="Average feature value for normal vs promotional text">
+    <div class="two"><img src="img/nlp-cv.jpg" alt="Cross-validation accuracy, BoW 0.889 vs TF-IDF 0.878"><img src="img/nlp-stopwords.jpg" alt="Effect of removing stopwords on accuracy"></div>
+    <img src="img/nlp-confusion.jpg" alt="Confusion matrices for both methods">
+  </div>
+</div></section>
+
+<section class="case flip" id="c4"><div class="wrap">
+  <div class="txt">
+    <span class="num">04 / 05 · Data Visualization · ISY358, 2026</span>
+    <h3>Video Games Sales Dashboard</h3>
+    <dl class="pa">
+      <div><dt>Problem</dt><dd style="margin:0">Find which genres, platforms and regions drive global game sales.</dd></div>
+      <div><dt>Approach</dt><dd style="margin:0">Cleaned the raw Kaggle file, then built pivot tables and an Excel dashboard by platform, genre, publisher, region and year.</dd></div>
+    </dl>
+    <div class="tiles"><div><strong>16,324</strong><span>games analysed</span></div><div><strong>49%</strong><span>of sales in North America</span></div><div><strong>PS2</strong><span>best-selling platform</span></div></div>
+    <p class="result">Action is the top genre at 1.7 billion copies, with Sports and Shooter behind it.</p>
+    <div class="tools"><span>Excel</span><span>Pivot tables</span><span>Dashboards</span></div>
+  </div>
+  <div class="vis">
+    <div class="frame"><span class="ft">Global sales by genre, millions of copies</span><div class="rows" id="genres"></div></div>
+    <div class="frame"><span class="ft">Share of sales by region</span><div class="rows" id="regions"></div></div>
+  </div>
+</div></section>
+
+<section class="case" id="c5"><div class="wrap">
+  <div class="txt">
+    <span class="num">05 / 05 · Big Data Analytics · ISY356, 2026</span>
+    <h3>Big Data Analytics in R</h3>
+    <dl class="pa">
+      <div><dt>Scope</dt><dd style="margin:0">A series of labs covering the full path from descriptive statistics to clustering and classification.</dd></div>
+      <div><dt>Methods</dt><dd style="margin:0">Trimmed means and outlier filtering, normal and log-normal distributions, K-Means with an elbow plot, and a Naive Bayes classifier.</dd></div>
+    </dl>
+    <div class="tools"><span>R</span><span>ggplot2</span><span>dplyr</span><span>e1071</span></div>
+  </div>
+  <div class="vis"><pre><code><span class="c"># K-Means on iris: choose k with the elbow plot</span>
+mydata <span class="k">&lt;-</span> select(iris, c(1, 2, 3, 4))
+
+wssplot <span class="k">&lt;-</span> <span class="k">function</span>(data, nc = 15, seed = 1234) {
+  wss <span class="k">&lt;-</span> (nrow(data) - 1) * sum(apply(data, 2, var))
+  <span class="k">for</span> (i <span class="k">in</span> 2:nc) {
+    set.seed(seed)
+    wss[i] <span class="k">&lt;-</span> sum(kmeans(data, centers = i)$withinss)
+  }
+  plot(1:nc, wss, type = "b",
+       xlab = "Number of clusters", ylab = "Within-group SS")
+}
+wssplot(mydata)
+km <span class="k">&lt;-</span> kmeans(mydata, centers = 3, nstart = 25)
+autoplot(km, mydata, frame = TRUE)</code></pre><span class="cap">lab_kmeans.R</span></div>
+</div></section>
+
+<style>
+#stack{background:var(--alt);border-top:1px solid var(--rule)}
+.stack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.stack div{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:22px}
+.stack h3{font-size:18px;margin-bottom:12px}
+.stack ul{list-style:none;padding:0;margin:0;display:grid;gap:7px;font-size:15px;color:var(--mute)}
+.stack li::before{content:"▸ ";color:var(--acc)}
+@media(max-width:900px){.stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.stack{grid-template-columns:1fr}}
+</style>
+<section id="stack" class="band"><div class="wrap">
+  <span class="eyebrow">Toolkit</span><h2>Technical stack</h2>
+  <div class="stack">
+    <div><h3>Analysis</h3><ul><li>Python · Pandas · NumPy</li><li>SQL</li><li>R · dplyr</li><li>Excel · pivots</li></ul></div>
+    <div><h3>Visualization</h3><ul><li>Power BI · DAX</li><li>Power Query</li><li>Matplotlib · Seaborn</li><li>ggplot2</li></ul></div>
+    <div><h3>Machine learning</h3><ul><li>scikit-learn pipelines</li><li>Classification</li><li>Clustering</li><li>Text features · NLP</li></ul></div>
+    <div><h3>Platforms</h3><ul><li>Microsoft Azure</li><li>Jupyter · VS Code</li><li>Git · GitHub</li><li>Microsoft Office</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.creds{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px)}
+.list{list-style:none;padding:0;margin:26px 0 0}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.list b{display:block;font-weight:600}
+.list span{font-size:14px;color:var(--mute)}
+.list time{font:500 13px "JetBrains Mono",monospace;color:var(--mute);white-space:nowrap}
+@media(max-width:900px){.creds{grid-template-columns:1fr}}
+</style>
+<section id="creds" class="band"><div class="wrap creds">
+  <div><span class="eyebrow">Credentials</span><h2>Certifications</h2><ul class="list" id="certlist"></ul></div>
+  <div><span class="eyebrow">Background</span><h2>Education &amp; roles</h2><ul class="list">
+    <li><div><b>King Saud University</b><span>BSc Information Systems, Data Science track</span></div><time>2022–2027</time></li>
+    <li><div><b>Head of Logistics &amp; Organization</b><span>Emerging Technologies Club, KSU</span></div><time>2026–now</time></li>
+  </ul></div>
+</div></section>
+
+<style>
+#contact{background:var(--navy);color:#fff;text-align:center}
+#contact h2{font-size:clamp(32px,4.4vw,52px)}
+#contact .sub{color:#b4c4c9;margin-inline:auto}
+#contact .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+footer{background:var(--navy);color:#7f959b;font-size:13px;text-align:center;padding:0 18px 28px}
+footer div{border-top:1px solid #ffffff14;padding-top:22px;max-width:1200px;margin:0 auto}
+</style>
+<section id="contact" class="band"><div class="wrap">
+  <span class="eyebrow" style="color:var(--mint)">Get in touch</span>
+  <h2>Looking for a data analyst for co-op?</h2>
+  <p class="sub">I'm open to field training and entry-level roles in data analysis and business intelligence. LinkedIn is the fastest way to reach me.</p>
+  <div class="btns"><a class="btn solid" href="https://www.linkedin.com/in/mohammed-alkhubrany">Message me on LinkedIn</a><a class="btn ghost" href="https://github.com/Mohammed200318">Source code on GitHub</a></div>
+</div></section>
+<footer><div>© 2026 Mohammed Al-Khubrany · Riyadh, Saudi Arabia</div></footer>
+
+<script>
+{
+const genres=[["Action",1722.9],["Sports",1309.2],["Shooter",1026.2],["Role-Playing",923.8],["Platform",829.1],["Misc",797.6]];
+const regions=[["N. America",4333.4],["Europe",2409.1],["Japan",1284.2],["Other",789.0]];
+const tot=regions.reduce((a,r)=>a+r[1],0), gmax=genres[0][1];
+const row=(n,w,v)=>`<div class="row"><span>${n}</span><div class="bar"><i style="width:${w}%"></i></div><b>${v}</b></div>`;
+document.getElementById("genres").innerHTML=genres.map(([n,v])=>row(n,(v/gmax*100).toFixed(1),Math.round(v).toLocaleString("en"))).join("");
+document.getElementById("regions").innerHTML=regions.map(([n,v])=>row(n,(v/tot*100).toFixed(1),(v/tot*100).toFixed(0)+"%")).join("");
+const certs=[["Azure Data Fundamentals (DP-900 learning paths)","Microsoft","Nov 2026"],["Data Analysis Bootcamp","SIYAQ","Aug 2026"],["Excel Bootcamp","SIYAQ","Aug 2026"],["Visual Design Using Adobe Photoshop","Adobe","Jun 2026"],["Microsoft Office Specialist (MOS)","Microsoft","Dec 2025"],["UI/UX","Satr","Dec 2025"],["AI Fundamentals with Capstone Project","IBM","Jul 2025"],["Artificial Intelligence Fundamentals","IBM","Jul 2025"],["Critical Thinking · Project Planning · Financial Analysis · Productivity","Misk Skills","2022"]];
+document.getElementById("certlist").innerHTML=certs.map(([n,o,d])=>`<li><div><b>${n}</b><span>${o}</span></div><time>${d}</time></li>`).join("");
+}
+</script>
+</body>
+</html>
