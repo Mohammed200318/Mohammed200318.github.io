@@ -391,7 +391,7 @@ if(window.THREE){
   const ray=new THREE.Raycaster(),v=new THREE.Vector2();
   cv.addEventListener("click",e=>{const b=cv.getBoundingClientRect();v.set((e.clientX-b.left)/b.width*2-1,-((e.clientY-b.top)/b.height)*2+1);ray.setFromCamera(v,cam);if(ray.intersectObject(bot,true).length)openAsk()});
 
-  const size=()=>{const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;const narrow=w<760;cam.position.set(0,1.05,narrow?7.6:6.4);cam.lookAt(0,narrow?.85:.95,0);cam.updateProjectionMatrix()};
+  const size=()=>{const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;const narrow=w<760,k=2*Math.tan(Math.PI/12);const d=Math.max(2/(narrow?.42:.5)/k,1.4/(narrow?.5:.24)/cam.aspect/k);cam.position.set(0,.9,d);cam.lookAt(0,narrow?.8:.75,0);cam.updateProjectionMatrix()};
   const ro=new ResizeObserver(size);ro.observe(cv);size();
 
   let shown=true;new IntersectionObserver(([en])=>{shown=en.isIntersecting}).observe(cv);
